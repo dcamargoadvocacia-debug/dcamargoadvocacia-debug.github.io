@@ -4,7 +4,7 @@
   "titulo": "Advogado imobiliário em Blumenau · DCAMARGO Advocacia"
  },
  "/areas/": {
-  "descricao": "Regularização de imóveis, compra e venda, locação, condomínios, herança, leilões, terrenos rurais e consultoria a municípios: veja como a DCAMARGO Advocacia…",
+  "descricao": "Regularização de imóveis, contratos, sucessões, condomínios, urbanismo, imóveis rurais e assessoria a municípios e entidades.",
   "titulo": "Áreas de atuação em direito imobiliário · DCAMARGO Advocacia"
  },
  "/areas/adjudicacao-compulsoria/": {
@@ -81,7 +81,7 @@
  },
  "/areas/imoveis-edificacoes/": {
   "descricao": "Diagnóstico jurídico de imóveis com pendências de documentação ou de registro.",
-  "titulo": "Imóvel sem escritura e construção · DCAMARGO Advocacia"
+  "titulo": "Imóvel sem escritura e averbação · DCAMARGO Advocacia"
  },
  "/areas/incorporacao-encargos/": {
   "descricao": "A avaliação distingue a correção contratual, os encargos financeiros e o regime do empreendimento.",
@@ -141,7 +141,7 @@
  },
  "/areas/registral/": {
   "descricao": "Análise da matrícula e dos atos de registro e de tabelionato necessários à regularidade do imóvel.",
-  "titulo": "Registro de imóveis e notas · DCAMARGO Advocacia"
+  "titulo": "Registro de imóveis e atos notariais · DCAMARGO Advocacia"
  },
  "/areas/registro-antigo/": {
   "descricao": "A análise dos registros anteriores e das medidas permite identificar o procedimento apropriado.",
@@ -196,7 +196,7 @@
   "titulo": "Zoneamento e direito de construir · DCAMARGO Advocacia"
  },
  "/contato/": {
-  "descricao": "Fale com a DCAMARGO Advocacia por WhatsApp ou e-mail. Conte a situação do imóvel e envie os documentos que já tiver.",
+  "descricao": "Contato com a DCAMARGO Advocacia por WhatsApp ou e-mail. Atendimento em Blumenau e on-line no Sul do Brasil.",
   "titulo": "Contato e atendimento on-line · DCAMARGO Advocacia"
  },
  "/escritorio/": {
@@ -204,8 +204,8 @@
   "titulo": "O escritório · DCAMARGO Advocacia"
  },
  "/ferramentas/": {
-  "descricao": "Calculadoras jurídicas para imóveis: multa de aluguel, ITBI, ITCMD, usucapião, reforma tributária, financiamento, leilão, inventário e mais de 50 simulações.",
-  "titulo": "Calculadoras e ferramentas imobiliárias · DCAMARGO Advocacia"
+  "descricao": "Simulações de tributos, custos registrais, locação, distrato, financiamento, sucessões e regularização de obras.",
+  "titulo": "Calculadoras jurídicas e imobiliárias · DCAMARGO Advocacia"
  },
  "/ferramentas/aluguel-atraso/": {
   "descricao": "Aluguel atrasado: Calcule uma parcela vencida. Calculadora de locação da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
@@ -276,8 +276,8 @@
   "titulo": "Divisão de bens no divórcio · DCAMARGO Advocacia"
  },
  "/ferramentas/documentos/": {
-  "descricao": "Matrícula, certidões, convenção, atas e outros documentos de imóvel: para que servem, onde conseguir e qual a validade de cada um.",
-  "titulo": "Documentos do imóvel e sua validade · DCAMARGO Advocacia"
+  "descricao": "Finalidade, órgão emissor e validade da matrícula, da escritura, das certidões e de outros documentos imobiliários.",
+  "titulo": "Documentos imobiliários · DCAMARGO Advocacia"
  },
  "/ferramentas/excesso/": {
   "descricao": "Excesso de meação ou quinhão: Compare o valor recebido com o devido. Calculadora de patrimônio da DCAMARGO Advocacia, com as ressalvas e a base legal…",
@@ -440,60 +440,60 @@
   "titulo": "Doação com reserva de usufruto · DCAMARGO Advocacia"
  },
  "/guias/": {
-  "descricao": "Guias objetivos sobre imóvel sem escritura, usucapião, inventário, compra, aluguel, condomínio, leilão e adjudicação, com os documentos e prazos principais.",
-  "titulo": "Guias práticos de direito imobiliário · DCAMARGO Advocacia"
+  "descricao": "Guias sobre imóvel sem escritura, usucapião, inventário, compra e venda, locação, condomínio, alienação fiduciária e adjudicação compulsória.",
+  "titulo": "Guias jurídicos de direito imobiliário · DCAMARGO Advocacia"
  },
  "/guias/adjudicacao-compulsoria/": {
-  "descricao": "Comprou um imóvel, mas a escritura não foi assinada? É um procedimento para obter o título necessário ao registro quando existe obrigação de transferir o…",
-  "titulo": "Adjudicação compulsória: guia prático · DCAMARGO Advocacia"
+  "descricao": "Adjudicação compulsória judicial e extrajudicial: requisitos, documentos e processamento do pedido.",
+  "titulo": "Adjudicação compulsória: requisitos · DCAMARGO Advocacia"
  },
  "/guias/adjudicacao-execucao/": {
-  "descricao": "É possível receber um imóvel como pagamento de uma dívida judicial? Na execução, o credor pode pedir que um bem penhorado lhe seja atribuído para satisfazer…",
+  "descricao": "Requisitos da adjudicação na execução, diferença entre crédito e avaliação e documentos.",
   "titulo": "Adjudicação de imóvel penhorado · DCAMARGO Advocacia"
  },
  "/guias/aluguel/": {
-  "descricao": "A Lei do Inquilinato equilibra direitos de quem aluga e de quem é inquilino. Conhecer as regras principais ajuda a evitar conflitos e a resolver os que…",
-  "titulo": "Aluguel: reajuste e garantias · DCAMARGO Advocacia"
+  "descricao": "Principais regras da Lei 8.245/1991 sobre reajuste, garantias, retomada, despejo e devolução do imóvel.",
+  "titulo": "Locação: reajuste, garantias e devolução · DCAMARGO Advocacia"
  },
  "/guias/antes-de-comprar/": {
-  "descricao": "A matrícula é a certidão de nascimento do imóvel. Conferir esse documento, e alguns outros, antes de assinar ou de pagar o sinal evita a maior parte dos…",
-  "titulo": "Antes de comprar: conferir a matrícula · DCAMARGO Advocacia"
+  "descricao": "Verificações na matrícula, certidões e cuidados jurídicos antes da compra de um imóvel.",
+  "titulo": "Compra de imóvel: análise da matrícula · DCAMARGO Advocacia"
  },
  "/guias/condominio/": {
-  "descricao": "A cota condominial paga as despesas de todos. Por isso, a lei dá ao condomínio meios rápidos de cobrança, e o atraso costuma sair caro.",
-  "titulo": "Cotas de condomínio em atraso · DCAMARGO Advocacia"
+  "descricao": "Encargos, execução de cotas condominiais, penhora da unidade e solução consensual.",
+  "titulo": "Cotas condominiais em atraso · DCAMARGO Advocacia"
  },
  "/guias/inventario/": {
-  "descricao": "Quando alguém falece deixando um imóvel, ele só passa para os herdeiros depois do inventário e do registro da partilha. Hoje, boa parte dos inventários pode…",
-  "titulo": "Inventário: cartório ou Justiça · DCAMARGO Advocacia"
+  "descricao": "Requisitos do inventário extrajudicial e do judicial, ITCMD, sobrepartilha e documentos para a transmissão de imóveis.",
+  "titulo": "Inventário extrajudicial e judicial · DCAMARGO Advocacia"
  },
  "/guias/leilao/": {
-  "descricao": "Na maior parte dos financiamentos, o imóvel fica em alienação fiduciária: em caso de atraso, o banco pode retomá-lo sem processo judicial. Os prazos são…",
-  "titulo": "Leilão do imóvel financiado · DCAMARGO Advocacia"
+  "descricao": "Etapas e prazos da execução extrajudicial da alienação fiduciária e direitos do devedor.",
+  "titulo": "Alienação fiduciária e leilão do imóvel · DCAMARGO Advocacia"
  },
  "/guias/sem-escritura/": {
-  "descricao": "Ter um contrato e morar no imóvel há anos não é o mesmo que ser dono no papel. Existem caminhos para regularizar, e a escolha depende dos documentos que você…",
-  "titulo": "Imóvel sem escritura: por onde começar · DCAMARGO Advocacia"
+  "descricao": "Alternativas para regularizar imóvel sem escritura: registro do título, adjudicação compulsória, usucapião e REURB.",
+  "titulo": "Imóvel sem escritura: como regularizar · DCAMARGO Advocacia"
  },
  "/guias/usucapiao/": {
-  "descricao": "A usucapião reconhece como dono quem exerce a posse de um imóvel pelo tempo e com os requisitos da lei. Desde o Código de Processo Civil de 2015, ela também…",
-  "titulo": "Usucapião em cartório, passo a passo · DCAMARGO Advocacia"
+  "descricao": "Modalidades de usucapião, prazos de posse, documentos e etapas do procedimento extrajudicial no Registro de Imóveis.",
+  "titulo": "Usucapião extrajudicial: requisitos e etapas · DCAMARGO Advocacia"
  },
  "/privacidade/": {
   "descricao": "Como a DCAMARGO Advocacia trata os dados pessoais recebidos pelo site, pelo WhatsApp e por e-mail, conforme a LGPD.",
   "titulo": "Política de privacidade · DCAMARGO Advocacia"
  },
  "/radar/": {
-  "descricao": "Notas curtas sobre mudanças na lei e na jurisprudência que afetam imóveis, tributos, inventário, condomínio e financiamento.",
-  "titulo": "Radar imobiliário: novidades jurídicas · DCAMARGO Advocacia"
+  "descricao": "Notas sobre leis, atos normativos e decisões com reflexo em imóveis, tributos, sucessões e condomínios.",
+  "titulo": "Radar imobiliário · DCAMARGO Advocacia"
  },
  "/radar/nota-condominio/": {
   "descricao": "Desde 30 de agosto de 2024, se a convenção não previr outros juros, a cota condominial em atraso tem juros pela taxa legal do Código Civil, além de correção…",
   "titulo": "Cota de condomínio em atraso e juros · DCAMARGO Advocacia"
  },
  "/radar/nota-inventario/": {
-  "descricao": "A parte do herdeiro menor ou incapaz deve ser recebida em fração ideal de cada bem, sem atos de disposição sobre esses bens, e a escritura depende de…",
-  "titulo": "Inventário em cartório e herdeiro menor · DCAMARGO Advocacia"
+  "descricao": "Resolução CNJ 571/2024: requisitos do inventário extrajudicial com herdeiro menor ou incapaz.",
+  "titulo": "Inventário extrajudicial com herdeiro menor · DCAMARGO Advocacia"
  },
  "/radar/nota-leilao/": {
   "descricao": "O Marco Legal das Garantias fixou o primeiro leilão em até 60 dias do registro da consolidação e o segundo nos 15 dias seguintes. Até o segundo leilão, o…",
@@ -508,7 +508,7 @@
   "titulo": "Legitimação fundiária: núcleos até 2016 · DCAMARGO Advocacia"
  },
  "/radar/nota-stf/": {
-  "descricao": "O Supremo julgou constitucional a retomada do imóvel pelo procedimento em cartório previsto na Lei 9.514/1997. O devedor continua podendo levar à Justiça…",
+  "descricao": "O STF julgou constitucional o procedimento extrajudicial da Lei 9.514/1997, sem afastar o controle judicial de irregularidades.",
   "titulo": "STF: execução extrajudicial fiduciária · DCAMARGO Advocacia"
  }
 }
