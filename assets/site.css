@@ -388,3 +388,8 @@ body.tem-folha{background:#fff!important;margin:0;padding:0}body.tem-folha>*:not
 }
 /* Ressalva junto ao resultado */
 .dc-aviso{margin:18px 0 0;padding:14px 16px;border:1px solid #c9a257;background:#faf5ea;color:#1a1814;font-size:.97rem;line-height:1.55;border-radius:5px}.dc-aviso b{font-weight:600}
+/* Devolução da caução: ajuda do campo, motivo e folha mais compacta */
+.dc-fields textarea{width:100%;padding:10px;border:1px solid #b9af97;background:#fff;font:inherit;font-weight:400;resize:vertical}
+.dc-ajuda{margin:-4px 0 4px;font-size:.9rem;line-height:1.5}.dc-ajuda a{color:#795414;text-decoration:underline;font-weight:600}
+.so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media print{.folha.f-compacta .f-corpo{padding-top:5mm}.folha.f-compacta h1{margin-bottom:2.5mm}.folha.f-compacta td{padding-block:.6mm}.folha.f-compacta .f-dest td{padding-block:1.2mm}.folha.f-compacta section{margin-bottom:2.8mm}.folha.f-compacta .f-aviso{padding-block:2.2mm;margin-bottom:3mm}.folha.f-compacta p{overflow-wrap:anywhere}}
