@@ -165,10 +165,10 @@ escreve('/ferramentas/documentos/','ferramentas',*sm('/ferramentas/documentos/')
 w=copy.copy(fe.find(id='dc-work')); del w['hidden']
 for i in('dc-cat','dc-title','dc-desc'): w.find(id=i).decompose()
 for t in T.values():
-    p=f'/ferramentas/{t["id"]}/'; tr=[('Ferramentas','/ferramentas/'),(t['title'],p)]; x=copy.copy(w); x.find(id='dc-note').string=t['note']+' '+DC['AVISO']
+    p=f'/ferramentas/{t["id"]}/'; tr=[('Ferramentas','/ferramentas/'),(t['title'],p)]; x=copy.copy(w); x.find(id='dc-note').string=t['note']; av=DC['AVISO'].split('. ',1); x.find(id='dc-note').insert_before(B(f'<p class="dc-aviso"><b>{e(av[0])}.</b> {e(av[1])}</p>','html.parser'))
     par=sorted((o for o in T.values() if o is not t),key=lambda o:o['grupo']!=t['grupo'])[:6]
     m=(f'{t["title"]} · calculadora · DCAMARGO Advocacia',f'{t["desc"]} Calculadora gratuita, sem cadastro. {t["note"]}'[:158].rsplit(' ',1)[0]+'…')
-    escreve(p,'ferramentas',*m,fdiv(topo(t['title'],t['desc'],tr)+f'<section class="band dc-tools"><div class="wrap"><a class="dc-back" href="/ferramentas/">‹ Todas as calculadoras</a>{x}<p class="dc-note">As simulações não constituem parecer jurídico, avaliação imobiliária ou cálculo tributário oficial. Confira os parâmetros com os órgãos competentes e os documentos do caso.</p></div></section><section class="band areia"><div class="wrap"><h2>Simulações relacionadas</h2><ul class="dc-links">'+''.join(f'<li><a class="link ouroe" href="/ferramentas/{o["id"]}/">{e(o["title"])}</a></li>' for o in par)+f'</ul><p style="margin-top:28px"><a class="botao" href="{zap(t["title"])}" rel="noopener" target="_blank">{icone("i-whats")}Contato pelo WhatsApp</a></p></div></section>'),tr,JS,f' data-ferramenta="{t["id"]}"')
+    escreve(p,'ferramentas',*m,fdiv(topo(t['title'],t['desc'],tr)+f'<section class="band dc-tools"><div class="wrap"><a class="dc-back" href="/ferramentas/">‹ Todas as calculadoras</a>{x}</div></section><section class="band areia"><div class="wrap"><h2>Simulações relacionadas</h2><ul class="dc-links">'+''.join(f'<li><a class="link ouroe" href="/ferramentas/{o["id"]}/">{e(o["title"])}</a></li>' for o in par)+f'</ul><p style="margin-top:28px"><a class="botao" href="{zap(t["title"])}" rel="noopener" target="_blank">{icone("i-whats")}Contato pelo WhatsApp</a></p></div></section>'),tr,JS,f' data-ferramenta="{t["id"]}"')
 
 # ---------- pesquisa ----------
 I=[]; tx=lambda h:re.sub(r'\s+',' ',B(h,'html.parser').get_text(' ')).strip()
