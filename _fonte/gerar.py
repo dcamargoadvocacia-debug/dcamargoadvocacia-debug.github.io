@@ -5,13 +5,25 @@ Uso: python3 _fonte/gerar.py            (site)
 Precisa de Python com beautifulsoup4 e de Node."""
 import copy,datetime,hashlib,html,json,pathlib,re,shutil,subprocess,sys
 from bs4 import BeautifulSoup as B
+CALCULADORAS=False  # True reativa as calculadoras (ver LEIAME.md)
 F=pathlib.Path(__file__).resolve().parent; R=F.parent; SITE='https://dcamargoadvocacia.com.br'
 PREVIA=pathlib.Path(sys.argv[2]) if len(sys.argv)>2 and sys.argv[1]=='--previa' else None
 OUT=PREVIA or R; HOJE=datetime.date.today().isoformat(); e=html.escape
 lê=lambda n:(F/n).read_text(encoding='utf8')
 M=json.loads(lê('metadados.json')); SIN=json.loads(lê('sinonimos.json')); doc=B(lê('modelo.html'),'html.parser')
-DC=json.loads(subprocess.check_output(['node','-e',"require('%s');const d=globalThis.DC;console.log(JSON.stringify({T:d.T.map(({id,cat,title,desc,note})=>({id,cat,title,desc,note,grupo:d.groups[cat]||cat})),AVISO:d.AVISO}))"%(R/'assets/calculos.js').as_posix()]))
-T={t['id']:t for t in DC['T']}
+DC=json.loads(subprocess.check_output(['node','-e',"require('%s');const d=globalThis.DC;console.log(JSON.stringify({T:d.T.map(({id,cat,title,desc,note})=>({id,cat,title,desc,note,grupo:d.groups[cat]||cat})),AVISO:d.AVISO}))"%(F/'calculadoras/calculos.js').as_posix()]))
+T={t['id']:t for t in DC['T']}; CALC=list(T)
+for n in('calculos.js','ferramentas.js'):
+    if CALCULADORAS: shutil.copy(F/'calculadoras'/n,R/'assets'/n)
+    else: (R/'assets'/n).unlink(missing_ok=True)
+if not CALCULADORAS:
+    T={}
+    for i in CALC: shutil.rmtree(OUT/'ferramentas'/i,ignore_errors=True)
+    doc.select_one('section.v5-tools').decompose()
+    for a in doc.select('a[data-sec="ferramentas"],footer a[href="/ferramentas/"]'): a['href']='/ferramentas/documentos/'; a.string='Documentos' if a.get('data-sec') else 'Documentos imobiliários'
+    r=doc.find(id='adj-result'); av=r.find_next_sibling('p'); r.find_previous_sibling('h2').decompose(); doc.find(id='adj-credit').find_parent(class_='dc-fields').decompose(); r.decompose()
+    av.string=av.text.replace(' O cálculo não inclui tributos, despesas ou preferências de terceiros.','')
+    x=doc.find(string=re.compile('Localize áreas de atuação, guias, documentos e calculadoras')); x.replace_with('Localize áreas de atuação, guias e documentos.')
 slug=lambda s:re.sub(r'[^a-z0-9]+','-',__import__('unicodedata').normalize('NFD',s).encode('ascii','ignore').decode().lower()).strip('-')
 ver=lambda n:hashlib.md5((R/'assets'/n).read_bytes()).hexdigest()[:8]
 
@@ -89,7 +101,7 @@ def topo(h1,sub,trilha):
 def lateral(assunto,links,titulo='Leia também'):
     return f'<aside class="lateral"><div class="cta-caso"><b>Atendimento</b><p>Envie um resumo do caso. Os documentos podem ser encaminhados posteriormente.</p><a class="botao" href="{zap(assunto)}" rel="noopener" target="_blank">{icone("i-whats")}Contato pelo WhatsApp</a><a class="link" href="/contato/">Outras formas de contato</a></div>'+(f'<div class="outros"><b>{titulo}</b>'+''.join(f'<a href="{u}">{e(n)}</a>' for n,u in links)+'</div>' if links else '')+'</aside>'
 artigo=lambda c,l:f'<section class="band" style="padding-top:56px"><div class="wrap artigo-grade"><article class="artigo">{c}</article>{l}</div></section>'
-def ferr(*ids): return [(T[i]['title'] if i in T else 'Documentos imobiliários','/ferramentas/'+i+'/') for i in ids]
+def ferr(*ids): return [(T[i]['title'] if i in T else 'Documentos imobiliários','/ferramentas/'+i+'/') for i in (ids if CALCULADORAS else ('documentos',))]
 
 # ---------- páginas que já existiam ----------
 sm=lambda p:(M[p]['titulo'],M[p]['descricao'])
@@ -124,7 +136,7 @@ for t in temas:
     if d.ul: c+='<h2>Escopo da atuação</h2>'+str(d.ul)
     c+='<h2>Atendimento</h2><ol><li>Relato do caso, com indicação do município do imóvel.</li><li>Envio dos documentos disponíveis.</li><li>Análise jurídica e apresentação das medidas possíveis, com etapas, custos e riscos.</li></ol>'
     if rel: c+='<h2>Leitura complementar</h2><ul>'+''.join(f'<li><a class="link ouroe" href="{u}">{e(n)}</a></li>' for n,u in rel)+'</ul>'
-    c+='<h2>Calculadoras e documentos</h2><ul>'+''.join(f'<li><a class="link ouroe" href="{u}">{e(n)}</a></li>' for n,u in ferr(*FG[g]))+'</ul><p class="aviso">Conteúdo informativo. A orientação jurídica depende da análise das circunstâncias e dos documentos de cada caso.</p>'
+    c+=f'<h2>{"Calculadoras e documentos" if CALCULADORAS else "Documentos"}</h2><ul>'+''.join(f'<li><a class="link ouroe" href="{u}">{e(n)}</a></li>' for n,u in ferr(*FG[g]))+'</ul><p class="aviso">Conteúdo informativo. A orientação jurídica depende da análise das circunstâncias e dos documentos de cada caso.</p>'
     outros=[x['id'] for x in temas if x['data-grupo']==g]; k=outros.index(i); viz=[outros[(k+n)%len(outros)] for n in range(1,min(5,len(outros)))]
     escreve(p,'areas',M[p]['titulo'],(pop+intro) if pop else M[p]['descricao'],topo(nome[i],GR[g],tr)+artigo(c,lateral(nome[i],[(nome[v],f'/areas/{v}/') for v in viz],'Temas relacionados')),tr)
 # ---------- setor público e entidades ----------
@@ -159,8 +171,9 @@ for t in T.values(): cat.find(id='dc-list').append(B(f'<a class="dc-tile" data-i
 cat.find(class_='dc-tools').insert_after(B('<section class="band areia"><div class="wrap"><h2>Documentos imobiliários</h2><p style="margin:12px 0 18px">Finalidade, órgão emissor e validade dos principais documentos.</p><a class="link ouroe" href="/ferramentas/documentos/">Consultar os documentos</a></div></section>','html.parser'))
 JS=('calculos.js','ferramentas.js');  # só nas páginas de cálculo
 fdiv=lambda x:f'<div data-pagina="ferramentas">{x}</div>'
-escreve('/ferramentas/','ferramentas',*sm('/ferramentas/'),fdiv(''.join(map(str,cat.contents))),[('Ferramentas','/ferramentas/')])
-tr=[('Ferramentas','/ferramentas/'),('Documentos imobiliários','/ferramentas/documentos/')]
+if CALCULADORAS: escreve('/ferramentas/','ferramentas',*sm('/ferramentas/'),fdiv(''.join(map(str,cat.contents))),[('Ferramentas','/ferramentas/')])
+else: escreve('/ferramentas/','','Calculadoras indisponíveis · DCAMARGO Advocacia','As calculadoras estão temporariamente indisponíveis.',topo('Calculadoras temporariamente indisponíveis','As simulações não podem ser usadas no momento.',[('Calculadoras','/ferramentas/')])+'<section class="band"><div class="wrap"><p>A consulta sobre documentos imobiliários e os guias continua disponível.</p><p style="margin-top:20px"><a class="link ouroe" href="/ferramentas/documentos/">Documentos imobiliários</a></p><p style="margin-top:12px"><a class="link ouroe" href="/guias/">Guias</a></p><p style="margin-top:12px"><a class="link ouroe" href="/contato/">Contato</a></p></div></section>',[('Calculadoras','/ferramentas/')],indexa=False)
+tr=([('Ferramentas','/ferramentas/')] if CALCULADORAS else [])+[('Documentos imobiliários','/ferramentas/documentos/')]
 escreve('/ferramentas/documentos/','ferramentas',*sm('/ferramentas/documentos/'),topo('Documentos imobiliários','Finalidade, órgão emissor e validade dos principais documentos.',tr)+docs,tr)
 w=copy.copy(fe.find(id='dc-work')); del w['hidden']
 for i in('dc-cat','dc-title','dc-desc'): w.find(id=i).decompose()
@@ -187,7 +200,7 @@ for n in notas: ind(n.h2.text.strip(),n.p.text,f'/radar/{n["id"]}/','Radar')
 for d in pag['inicio'].select('.faq details'): ind(d.summary.text,d.p.text,'/','Dúvidas frequentes')
 indice='/* Gerado por _fonte/gerar.py */\nwindow.INDICE='+json.dumps(I,ensure_ascii=False)+';\n'
 (R/'assets/busca-indice.js').write_text(indice,encoding='utf8')
-escreve('/busca/','busca','Pesquisa · DCAMARGO Advocacia','Pesquise áreas, guias, calculadoras e documentos no site da DCAMARGO Advocacia.',miolo('busca'),[('Pesquisa','/busca/')],('busca-indice.js','busca.js'),indexa=False)
+escreve('/busca/','busca','Pesquisa · DCAMARGO Advocacia',f'Pesquise áreas, guias{", calculadoras" if CALCULADORAS else ""} e documentos no site da DCAMARGO Advocacia.',miolo('busca'),[('Pesquisa','/busca/')],('busca-indice.js','busca.js'),indexa=False)
 
 if PREVIA:
     shutil.copytree(R/'assets',OUT/'assets',dirs_exist_ok=True); shutil.copy(R/'favicon.svg',OUT)
