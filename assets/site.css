@@ -363,3 +363,7 @@ h1:focus{outline:none}
 .hero-v5 .hero-visual{background:#17171b}.hero-v5 .hero-visual img{width:60%;object-fit:cover;object-position:center}
 @media(min-width:961px){.hero-v5::before{background:linear-gradient(90deg,#17171b 0%,#17171b 40%,#17171b00 62%)}}
 @media(max-width:960px){.hero-v5 .hero-visual img{width:100%}}
+/* Municípios e entidades */
+.pub-h{font-size:clamp(1.4rem,2.2vw,1.8rem);font-weight:500;margin:44px 0 18px}.grade.dois{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:28px}
+.artigo li+li{margin-top:2px}.lista-guias a{padding:24px 24px 26px}
+@media(max-width:700px){.grade.dois{grid-template-columns:minmax(0,1fr)}}

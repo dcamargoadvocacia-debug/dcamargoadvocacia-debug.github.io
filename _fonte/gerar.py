@@ -93,7 +93,7 @@ def ferr(*ids): return [(T[i]['title'] if i in T else 'Documentos imobiliários'
 
 # ---------- páginas que já existiam ----------
 sm=lambda p:(M[p]['titulo'],M[p]['descricao'])
-escreve('/','inicio','DCAMARGO Advocacia · Regularização de imóveis e direito público em Blumenau/SC','Regularização de imóveis, usucapião, REURB, contratos e inventário em Blumenau e no Vale do Itajaí. Apoio jurídico a municípios e OSCs. Atendimento on-line no Sul.',miolo('inicio'))
+escreve('/','inicio','DCAMARGO Advocacia · Regularização de imóveis e direito público no Sul do Brasil','Regularização de imóveis, usucapião, REURB, contratos e inventário. Assessoria a municípios e entidades no Paraná, em Santa Catarina e no Rio Grande do Sul.',miolo('inicio'))
 for k,n in [('guias','Guias'),('radar','Radar imobiliário'),('escritorio','O escritório'),('contato','Contato'),('privacidade','Política de privacidade')]:
     escreve(f'/{k}/',k,*sm(f'/{k}/'),miolo(k),[(n,f'/{k}/')])
 guias={k.split('/')[1]:pag[k].h1.text.strip() for k in pag if k.startswith('guia/')}
@@ -106,9 +106,9 @@ GR={'regularizacao':'Regularização de imóveis','contratos':'Contratos imobili
 FG={'regularizacao':('documentos','usucapiao-custo','registro'),'contratos':('aquisicao','itbi','documentos'),'patrimonio':('inventario','itcmd-sc','partilha'),'condominios':('debito','rateio'),'territorio':('potencial','regularizar-obra','itr'),'institucional':('outorga','potencial')}
 temas=pag['areas'].find_all('details',class_='tema'); nome={t['id']:t.strong.text.strip() for t in temas}
 COMPLETAS={
- 'usucapiao':('usucapiao.html','Usucapião extrajudicial e judicial','Reconhecimento da propriedade pela posse prolongada. Atuação em Blumenau, no Vale do Itajaí e em todo o Sul.','Usucapião extrajudicial e judicial em Blumenau · DCAMARGO Advocacia','Requisitos da usucapião, procedimento no Registro de Imóveis, provas da posse e via judicial. Atuação em Blumenau, no Vale do Itajaí e on-line no Sul.','usucapião',[('Guia: prazos e modalidades','/guias/usucapiao/'),('Regularização de imóveis','/regularizacao-de-imoveis/'),('Custos da usucapião extrajudicial','/ferramentas/usucapiao-custo/')]),
- 'reurb':('reurb.html','Regularização Fundiária Urbana (REURB)','Assessoria a moradores, associações e proprietários de núcleos urbanos informais.','REURB em Blumenau e Vale do Itajaí · DCAMARGO Advocacia','Regularização de núcleos urbanos informais: REURB-S e REURB-E, legitimados, etapas, documentos e Programa Lar Legal em Santa Catarina.','REURB',[('Para municípios e OSCs','/areas/institucional/'),('Regularização de imóveis','/regularizacao-de-imoveis/'),('Radar: a data limite da legitimação fundiária','/radar/nota-reurb/')]),
- 'institucional':('institucional.html','Assessoria a municípios e organizações da sociedade civil','Regularização fundiária, imóveis públicos, habitação e parcerias.','Assessoria a municípios e OSCs em Santa Catarina · DCAMARGO Advocacia','Apoio jurídico a prefeituras e OSCs: REURB, gestão de imóveis públicos, habitação, desapropriação e parcerias da Lei 13.019/2014.','assessoria a município ou OSC',[('REURB','/areas/reurb/'),('Desapropriação e servidão','/areas/desapropriacao/'),('Zoneamento e direito de construir','/areas/zoneamento/')])}
+ 'usucapiao':('usucapiao.html','Usucapião extrajudicial e judicial','Reconhecimento da propriedade pela posse prolongada. Atuação no Paraná, em Santa Catarina e no Rio Grande do Sul.','Usucapião extrajudicial e judicial · DCAMARGO Advocacia','Requisitos da usucapião, procedimento no Registro de Imóveis, provas da posse e via judicial. Atuação nos três estados do Sul.','usucapião',[('Guia: prazos e modalidades','/guias/usucapiao/'),('Regularização de imóveis','/regularizacao-de-imoveis/'),('Custos da usucapião extrajudicial','/ferramentas/usucapiao-custo/')]),
+ 'reurb':('reurb.html','Regularização Fundiária Urbana (REURB)','Assessoria a moradores, associações e proprietários de núcleos urbanos informais.','REURB: Regularização Fundiária Urbana · DCAMARGO Advocacia','Regularização de núcleos urbanos informais: REURB-S e REURB-E, legitimados, etapas, e documentos. Atuação nos três estados do Sul.','REURB',[('Para municípios e OSCs','/areas/institucional/'),('Regularização de imóveis','/regularizacao-de-imoveis/'),('Radar: a data limite da legitimação fundiária','/radar/nota-reurb/')]),
+ 'institucional':('institucional.html','Municípios e entidades','Assessoria jurídica ao setor público e às organizações da sociedade civil.','Assessoria a municípios e entidades · DCAMARGO Advocacia','Apoio jurídico a prefeituras e OSCs: REURB, gestão de imóveis públicos, habitação, desapropriação e parcerias da Lei 13.019/2014.','assessoria a município ou OSC',[('Municípios','/municipios/'),('Entidades','/entidades/'),('Criação de ZEIS','/municipios/zeis/')])}
 ix=copy.copy(pag['areas'])
 for t in ix.find_all('details',class_='tema'):
     t['data-busca']=SIN.get(t['id'],'')
@@ -127,8 +127,23 @@ for t in temas:
     c+='<h2>Calculadoras e documentos</h2><ul>'+''.join(f'<li><a class="link ouroe" href="{u}">{e(n)}</a></li>' for n,u in ferr(*FG[g]))+'</ul><p class="aviso">Conteúdo informativo. A orientação jurídica depende da análise das circunstâncias e dos documentos de cada caso.</p>'
     outros=[x['id'] for x in temas if x['data-grupo']==g]; k=outros.index(i); viz=[outros[(k+n)%len(outros)] for n in range(1,min(5,len(outros)))]
     escreve(p,'areas',M[p]['titulo'],(pop+intro) if pop else M[p]['descricao'],topo(nome[i],GR[g],tr)+artigo(c,lateral(nome[i],[(nome[v],f'/areas/{v}/') for v in viz],'Temas relacionados')),tr)
+# ---------- setor público e entidades ----------
+sys.path.insert(0,str(F/'paginas')); sys.dont_write_bytecode=True
+from publico import MUNICIPIOS,ENTIDADES
+ul=lambda x:'<ul>'+''.join(f'<li>{e(i)}</li>' for i in x)+'</ul>'
+PUB=[('municipios','Municípios',MUNICIPIOS,'Regularização fundiária, planejamento urbano, território e patrimônio imobiliário público.','Assessoria jurídica a municípios: ZEIS, REURB, plano diretor, imóveis públicos, áreas de risco e desapropriação. Atuação nos três estados do Sul.','A assessoria reúne os temas em que o direito imobiliário e o direito público se encontram. O trabalho complementa a procuradoria e as equipes técnicas, com pareceres, minutas e orientação de procedimentos.'),
+ ('entidades','Entidades',ENTIDADES,'Organização institucional, patrimônio e parcerias com o Poder Público.','Assessoria jurídica a associações e OSCs: estatuto, sede, imunidade, parcerias, chamamento público e prestação de contas. Atuação nos três estados do Sul.','Associações, fundações e demais organizações da sociedade civil contam com orientação para organizar documentos, proteger o patrimônio e conduzir parcerias com o Poder Público.')]
+for k,n,tm,sub,de,ab in PUB:
+    base=[('Municípios e entidades','/areas/institucional/'),(n,f'/{k}/')]; c=f'<p class="lead" style="max-width:48rem">{e(ab)}</p>'
+    for g in dict.fromkeys(v[0] for v in tm.values()):
+        c+=f'<h2 class="pub-h">{e(g)}</h2><div class="lista-guias">'+''.join(f'<a href="/{k}/{i}/"><b>{e(v[1])}</b><span>{e(v[2])}</span></a>' for i,v in tm.items() if v[0]==g)+'</div>'
+    escreve(f'/{k}/','areas',f'{n}: assessoria jurídica · DCAMARGO Advocacia',de,topo(n,sub,base)+f'<section class="band"><div class="wrap">{c}<p style="margin-top:36px"><a class="botao" href="{zap("assessoria a "+n.lower())}" rel="noopener" target="_blank">{icone("i-whats")}Contato pelo WhatsApp</a></p><p class="aviso">Conteúdo informativo. A orientação jurídica depende da análise de cada situação.</p></div></section>',base)
+    for i,(g,t1,s1,ld,hi,at,po,dc,bl) in tm.items():
+        pp=f'/{k}/{i}/'; t2=base+[(t1,pp)]; viz=[(v[1],f'/{k}/{j}/') for j,v in tm.items() if v[0]==g and j!=i] or [(v[1],f'/{k}/{j}/') for j,v in tm.items() if j!=i][:4]
+        c=f'<p class="lead">{e(ld)}</p><h2>Situações mais comuns</h2>{ul(hi)}<h2>Escopo da atuação</h2>{ul(at)}<h2>O que a legislação prevê</h2>{ul(po)}<div class="caixa-docs"><h2>Documentos para a análise inicial</h2>{ul(dc)}</div><p class="aviso">Base legal: {e(bl)}. Conteúdo informativo. A orientação jurídica depende da análise de cada situação.</p>'
+        escreve(pp,'areas',f'{t1} · {n} · DCAMARGO Advocacia',f'{s1} Atuação no Paraná, em Santa Catarina e no Rio Grande do Sul.',topo(t1,s1,t2)+artigo(c,lateral(t1,viz+[('Todos os temas: '+n,f'/{k}/')],'Temas relacionados')),t2)
 p='/regularizacao-de-imoveis/'; tr=[('Regularização de imóveis',p)]
-escreve(p,'areas','Regularização de imóveis em Blumenau e Vale do Itajaí · DCAMARGO Advocacia','Regularização de imóvel sem escritura, construção não averbada e loteamento irregular. Atuação extrajudicial e judicial em Blumenau e no Vale do Itajaí.',topo('Regularização de imóveis em Blumenau e região','Análise da matrícula, dos títulos e da posse para definir a via extrajudicial, administrativa ou judicial.',tr)+artigo(lê('paginas/regularizacao.html'),lateral('regularização de imóvel',[('Usucapião','/areas/usucapiao/'),('REURB','/areas/reurb/'),('Guia: imóvel sem escritura','/guias/sem-escritura/'),('Custos de regularização de obra','/ferramentas/regularizar-obra/')])),tr)
+escreve(p,'areas','Regularização de imóveis no Sul do Brasil · DCAMARGO Advocacia','Regularização de imóvel sem escritura, construção não averbada e loteamento irregular. Atuação no Paraná, em Santa Catarina e no Rio Grande do Sul.',topo('Regularização de imóveis','Análise da matrícula, dos títulos e da posse para definir a via extrajudicial, administrativa ou judicial.',tr)+artigo(lê('paginas/regularizacao.html'),lateral('regularização de imóvel',[('Usucapião','/areas/usucapiao/'),('REURB','/areas/reurb/'),('Guia: imóvel sem escritura','/guias/sem-escritura/'),('Custos de regularização de obra','/ferramentas/regularizar-obra/')])),tr)
 
 # ---------- radar ----------
 notas=pag['radar'].find_all('article',class_='nota-radar')
@@ -158,9 +173,12 @@ for t in T.values():
 # ---------- pesquisa ----------
 I=[]; tx=lambda h:re.sub(r'\s+',' ',B(h,'html.parser').get_text(' ')).strip()
 def ind(ti,de,hr,ca,si='',te=''): I.append(dict(titulo=ti,desc=de,href=hr,cat=ca,sinonimos=si,texto=te))
-ind('Regularização de imóveis em Blumenau e região','Imóvel sem escritura, construção não averbada e terreno irregular.','/regularizacao-de-imoveis/','Áreas de atuação','casa sem escritura sem documento regularizar terreno contrato de gaveta',tx(lê('paginas/regularizacao.html')))
+ind('Regularização de imóveis','Imóvel sem escritura, construção não averbada e terreno irregular.','/regularizacao-de-imoveis/','Áreas de atuação','casa sem escritura sem documento regularizar terreno contrato de gaveta',tx(lê('paginas/regularizacao.html')))
 for t in temas:
     pop=t.find(class_='popular'); i=t['id']; ind(nome[i],pop.text if pop else t.div.p.text,f'/areas/{i}/','Áreas de atuação',SIN.get(i,''),tx(lê('paginas/'+COMPLETAS[i][0])) if i in COMPLETAS else tx(str(t)))
+for k,n,tm,sub,de,ab in PUB:
+    ind(n,sub,f'/{k}/',n,'setor publico prefeitura gestor publico' if k=='municipios' else 'osc ong associacao terceiro setor mrosc',ab)
+    for i,v in tm.items(): ind(v[1],v[2],f'/{k}/{i}/',n,{'zeis':'zona especial de interesse social zeis','parcerias':'mrosc termo de fomento colaboracao','areas-de-risco':'enchente encosta app'}.get(i,''),v[3]+' '+' '.join(v[4]+v[5]+v[6]))
 for g,h in guias.items():
     s=pag['guia/'+g].find(class_='sub') or pag['guia/'+g].find(class_='lead'); ind(h,s.text.strip() if s else '',f'/guias/{g}/','Guias',SIN.get(g,''),tx(miolo('guia/'+g)))
 for t in T.values(): ind(t['title'],t['desc'],f'/ferramentas/{t["id"]}/','Calculadoras','imposto da obra construir casa' if re.search('sero|inss|iss|cub|sinapi',t['title'],re.I) else 'cancelar compra desistir apartamento dinheiro de volta' if 'distrato' in t['title'].lower() else '')
