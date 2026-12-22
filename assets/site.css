@@ -359,3 +359,7 @@ h1:focus{outline:none}
 .artigo .faq{margin-top:8px}.artigo .tabela-rolagem{margin-top:8px}
 @media(max-width:600px){.dc-links{grid-template-columns:minmax(0,1fr)}}
 @media(min-width:961px){.hero-v5 .hero-copy{max-width:39%}.hero-v5 .acoes{gap:12px}.hero-v5 .acoes a{padding-inline:18px}}
+/* Capa: planta de loteamento */
+.hero-v5 .hero-visual{background:#17171b}.hero-v5 .hero-visual img{width:60%;object-fit:cover;object-position:center}
+@media(min-width:961px){.hero-v5::before{background:linear-gradient(90deg,#17171b 0%,#17171b 40%,#17171b00 62%)}}
+@media(max-width:960px){.hero-v5 .hero-visual img{width:100%}}
