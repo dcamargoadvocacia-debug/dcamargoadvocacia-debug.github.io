@@ -1,0 +1,514 @@
+{
+ "/": {
+  "descricao": "Advocacia imobiliária em Blumenau/SC com atendimento on-line no Sul do Brasil: regularização de imóveis, usucapião, inventário, contratos, locação…",
+  "titulo": "Advogado imobiliário em Blumenau · DCAMARGO Advocacia"
+ },
+ "/areas/": {
+  "descricao": "Regularização de imóveis, compra e venda, locação, condomínios, herança, leilões, terrenos rurais e consultoria a municípios: veja como a DCAMARGO Advocacia…",
+  "titulo": "Áreas de atuação em direito imobiliário · DCAMARGO Advocacia"
+ },
+ "/areas/adjudicacao-compulsoria/": {
+  "descricao": "A obrigação de transferir o imóvel pode ser exigida judicialmente ou, presentes os requisitos legais, no Registro de Imóveis. A análise do contrato, dos…",
+  "titulo": "Adjudicação compulsória de imóvel · DCAMARGO Advocacia"
+ },
+ "/areas/adjudicacao-execucao/": {
+  "descricao": "O credor pode requerer a adjudicação pelo valor não inferior ao da avaliação, observados o processo e os direitos de terceiros.",
+  "titulo": "Adjudicação em execução judicial · DCAMARGO Advocacia"
+ },
+ "/areas/arras/": {
+  "descricao": "Os efeitos dependem do contrato, da legislação e da situação da negociação.",
+  "titulo": "Arras, corretagem e preferência · DCAMARGO Advocacia"
+ },
+ "/areas/arrematacao/": {
+  "descricao": "A análise do edital, da matrícula e das despesas é essencial antes da aquisição.",
+  "titulo": "Arrematação judicial e extrajudicial · DCAMARGO Advocacia"
+ },
+ "/areas/bem-familia/": {
+  "descricao": "Proteção do bem de família contra penhora: requisitos legais, exceções e análise do imóvel residencial da família.",
+  "titulo": "Bem de família e penhora · DCAMARGO Advocacia"
+ },
+ "/areas/benfeitorias/": {
+  "descricao": "A eventual indenização depende da natureza das melhorias, da posse e dos acordos existentes.",
+  "titulo": "Indenização por benfeitorias · DCAMARGO Advocacia"
+ },
+ "/areas/cessao/": {
+  "descricao": "A transferência de direitos não equivale necessariamente à transferência da propriedade registrada.",
+  "titulo": "Cessão de direitos sobre imóvel · DCAMARGO Advocacia"
+ },
+ "/areas/condominial/": {
+  "descricao": "Orientação para a organização, a administração e a convivência em condomínios.",
+  "titulo": "Direito condominial · Condomínios · DCAMARGO Advocacia"
+ },
+ "/areas/contratos/": {
+  "descricao": "Análise, elaboração e revisão dos instrumentos usados nos negócios com imóveis.",
+  "titulo": "Compra e venda e contratos imobiliários · DCAMARGO Advocacia"
+ },
+ "/areas/desapropriacao/": {
+  "descricao": "A intervenção pública e a eventual indenização dependem do procedimento e do direito atingido.",
+  "titulo": "Desapropriação e servidão · DCAMARGO Advocacia"
+ },
+ "/areas/distrato/": {
+  "descricao": "A restituição e eventuais penalidades dependem do contrato, do motivo e do regime jurídico aplicável.",
+  "titulo": "Distrato e atraso na entrega · DCAMARGO Advocacia"
+ },
+ "/areas/divisao/": {
+  "descricao": "A divisão ou alienação de bem comum depende da possibilidade de divisão e dos direitos dos coproprietários.",
+  "titulo": "Extinção de condomínio e divisão · DCAMARGO Advocacia"
+ },
+ "/areas/duvida-registral/": {
+  "descricao": "O procedimento permite examinar a exigência registral, conforme a legislação aplicável.",
+  "titulo": "Suscitação de dúvida registral · DCAMARGO Advocacia"
+ },
+ "/areas/estremacao/": {
+  "descricao": "A individualização depende da situação registral, das normas locais e dos requisitos técnicos.",
+  "titulo": "Estremação, desmembramento e unificação · DCAMARGO Advocacia"
+ },
+ "/areas/eviccao/": {
+  "descricao": "A conferência da titularidade e dos riscos deve preceder a contratação.",
+  "titulo": "Evicção e fraudes imobiliárias · DCAMARGO Advocacia"
+ },
+ "/areas/financiamento/": {
+  "descricao": "Análise do crédito imobiliário, das garantias e da renegociação com instituições financeiras.",
+  "titulo": "Financiamento e alienação fiduciária · DCAMARGO Advocacia"
+ },
+ "/areas/heranca-direitos/": {
+  "descricao": "São atos distintos, com requisitos formais e efeitos tributários próprios.",
+  "titulo": "Cessão de direitos hereditários · DCAMARGO Advocacia"
+ },
+ "/areas/imissao/": {
+  "descricao": "A via jurídica depende do título e da situação de quem ocupa o imóvel.",
+  "titulo": "Imissão na posse · DCAMARGO Advocacia"
+ },
+ "/areas/imoveis-edificacoes/": {
+  "descricao": "Diagnóstico jurídico de imóveis com pendências de documentação ou de registro.",
+  "titulo": "Imóvel sem escritura e construção · DCAMARGO Advocacia"
+ },
+ "/areas/incorporacao-encargos/": {
+  "descricao": "A avaliação distingue a correção contratual, os encargos financeiros e o regime do empreendimento.",
+  "titulo": "Patrimônio de afetação e juros de obra · DCAMARGO Advocacia"
+ },
+ "/areas/incorporacao/": {
+  "descricao": "Assessoria em empreendimentos e nas relações entre adquirentes, construtoras e incorporadoras.",
+  "titulo": "Incorporação e relações de consumo · DCAMARGO Advocacia"
+ },
+ "/areas/institucional/": {
+  "descricao": "Assessoria que relaciona o direito imobiliário à gestão pública e às organizações da sociedade civil.",
+  "titulo": "Imobiliário para municípios e OSCs · DCAMARGO Advocacia"
+ },
+ "/areas/laje/": {
+  "descricao": "São direitos distintos, sujeitos a requisitos registrais e urbanísticos.",
+  "titulo": "Direito de laje e de superfície · DCAMARGO Advocacia"
+ },
+ "/areas/leilao-garantias/": {
+  "descricao": "Os direitos e prazos dependem da intimação, do contrato e da fase do procedimento.",
+  "titulo": "Alienação fiduciária e purgação da mora · DCAMARGO Advocacia"
+ },
+ "/areas/leiloes/": {
+  "descricao": "Análise para aquisição em leilão e defesa em procedimentos de execução.",
+  "titulo": "Leilões e execuções · DCAMARGO Advocacia"
+ },
+ "/areas/locacao/": {
+  "descricao": "Assessoria a locadores e locatários em contratos e conflitos de locação.",
+  "titulo": "Locação · Contratos imobiliários · DCAMARGO Advocacia"
+ },
+ "/areas/obra/": {
+  "descricao": "A regularização depende das normas urbanísticas e dos documentos da obra.",
+  "titulo": "Regularização de obras e habite-se · DCAMARGO Advocacia"
+ },
+ "/areas/onus/": {
+  "descricao": "O cancelamento exige título ou autorização adequada ao tipo de restrição.",
+  "titulo": "Cancelamento de ônus reais · DCAMARGO Advocacia"
+ },
+ "/areas/partilha/": {
+  "descricao": "A divisão depende do regime de bens, da origem do patrimônio e das dívidas.",
+  "titulo": "Partilha de bens no divórcio · DCAMARGO Advocacia"
+ },
+ "/areas/permuta/": {
+  "descricao": "A operação exige análise do título, dos valores e das consequências tributárias.",
+  "titulo": "Permuta e dação em pagamento · DCAMARGO Advocacia"
+ },
+ "/areas/planejamento/": {
+  "descricao": "Os instrumentos devem ser escolhidos conforme o patrimônio e os limites legais, sem promessa de proteção absoluta.",
+  "titulo": "Testamento, holding e sucessão · DCAMARGO Advocacia"
+ },
+ "/areas/posse-acoes/": {
+  "descricao": "A medida depende da posse, da propriedade e das circunstâncias da ocupação.",
+  "titulo": "Ações possessórias e reivindicatória · DCAMARGO Advocacia"
+ },
+ "/areas/posse/": {
+  "descricao": "Defesa da posse e da propriedade por vias judiciais e extrajudiciais, com análise da documentação e da situação do imóvel.",
+  "titulo": "Posse, propriedade e ações · DCAMARGO Advocacia"
+ },
+ "/areas/registral/": {
+  "descricao": "Análise da matrícula e dos atos de registro e de tabelionato necessários à regularidade do imóvel.",
+  "titulo": "Registro de imóveis e notas · DCAMARGO Advocacia"
+ },
+ "/areas/registro-antigo/": {
+  "descricao": "A análise dos registros anteriores e das medidas permite identificar o procedimento apropriado.",
+  "titulo": "Transcrição antiga e retificação · DCAMARGO Advocacia"
+ },
+ "/areas/reurb/": {
+  "descricao": "Atuação jurídica em REURB e em programas de regularização de núcleos urbanos.",
+  "titulo": "Regularização fundiária urbana (REURB) · DCAMARGO Advocacia"
+ },
+ "/areas/rural-extra/": {
+  "descricao": "A documentação rural e a identificação dos limites dependem da situação do imóvel.",
+  "titulo": "Imóvel rural e georreferenciamento · DCAMARGO Advocacia"
+ },
+ "/areas/rural/": {
+  "descricao": "Regularidade, uso e negócios de imóveis rurais: documentação, georreferenciamento, posse e conflitos no campo.",
+  "titulo": "Imóveis rurais · DCAMARGO Advocacia"
+ },
+ "/areas/sobrepartilha/": {
+  "descricao": "Sobrepartilha de bens esquecidos ou descobertos após o inventário, com o procedimento e o alvará judicial adequados.",
+  "titulo": "Sobrepartilha e alvará judicial · DCAMARGO Advocacia"
+ },
+ "/areas/sucessoes/": {
+  "descricao": "Inventário, partilha e planejamento sucessório para organizar a titularidade e a transmissão de imóveis na família.",
+  "titulo": "Inventário, partilha e planejamento · DCAMARGO Advocacia"
+ },
+ "/areas/tributacao/": {
+  "descricao": "Obrigações tributárias ligadas ao patrimônio e às operações com imóveis.",
+  "titulo": "Tributação imobiliária · DCAMARGO Advocacia"
+ },
+ "/areas/urbanistico/": {
+  "descricao": "Direito urbanístico, parcelamento do solo e regras de uso e ocupação que incidem sobre imóveis urbanos e loteamentos.",
+  "titulo": "Direito urbanístico e do solo · DCAMARGO Advocacia"
+ },
+ "/areas/usucapiao/": {
+  "descricao": "Análise da posse, dos documentos e da via adequada para o reconhecimento da propriedade.",
+  "titulo": "Usucapião · Regularização de imóveis · DCAMARGO Advocacia"
+ },
+ "/areas/usufruto/": {
+  "descricao": "A proteção do uso do imóvel depende do direito constituído e das circunstâncias familiares.",
+  "titulo": "Doação, usufruto e habitação · DCAMARGO Advocacia"
+ },
+ "/areas/vicios/": {
+  "descricao": "A responsabilidade depende da origem do defeito, dos prazos e dos elementos de prova.",
+  "titulo": "Vícios construtivos e responsabilidade · DCAMARGO Advocacia"
+ },
+ "/areas/vizinhanca/": {
+  "descricao": "A análise envolve limites de uso, passagem e interferências entre propriedades.",
+  "titulo": "Direito de vizinhança e servidões · DCAMARGO Advocacia"
+ },
+ "/areas/zoneamento/": {
+  "descricao": "A viabilidade depende das normas do município e das restrições incidentes sobre a área.",
+  "titulo": "Zoneamento e direito de construir · DCAMARGO Advocacia"
+ },
+ "/contato/": {
+  "descricao": "Fale com a DCAMARGO Advocacia por WhatsApp ou e-mail. Conte a situação do imóvel e envie os documentos que já tiver.",
+  "titulo": "Contato e atendimento on-line · DCAMARGO Advocacia"
+ },
+ "/escritorio/": {
+  "descricao": "Conheça a DCAMARGO Advocacia: análise própria de cada imóvel e de cada caso, com atuação consultiva, extrajudicial e judicial em direito imobiliário.",
+  "titulo": "O escritório · DCAMARGO Advocacia"
+ },
+ "/ferramentas/": {
+  "descricao": "Calculadoras jurídicas para imóveis: multa de aluguel, ITBI, ITCMD, usucapião, reforma tributária, financiamento, leilão, inventário e mais de 50 simulações.",
+  "titulo": "Calculadoras e ferramentas imobiliárias · DCAMARGO Advocacia"
+ },
+ "/ferramentas/aluguel-atraso/": {
+  "descricao": "Aluguel atrasado: Calcule uma parcela vencida. Calculadora de locação da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Calculadora de aluguel atrasado · DCAMARGO Advocacia"
+ },
+ "/ferramentas/aluguel-dias/": {
+  "descricao": "Aluguel proporcional: Calcule o aluguel por dias. Calculadora de locação da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Calculadora de aluguel proporcional · DCAMARGO Advocacia"
+ },
+ "/ferramentas/amortizar/": {
+  "descricao": "Amortizar ou quitar financiamento: Compare o saldo após pagamento extraordinário. Calculadora de financiamento da DCAMARGO Advocacia, com as ressalvas e a…",
+  "titulo": "Amortizar ou quitar financiamento · DCAMARGO Advocacia"
+ },
+ "/ferramentas/antes-depois/": {
+  "descricao": "Antes e depois da reforma: comparação: Compare tributos sobre consumo já apurados para a mesma operação. Calculadora de tributos da DCAMARGO Advocacia, com…",
+  "titulo": "Antes e depois da reforma tributária · DCAMARGO Advocacia"
+ },
+ "/ferramentas/aquisicao/": {
+  "descricao": "Custos de aquisição: Some preço, tributos e despesas. Calculadora de compra e venda da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Custos de aquisição do imóvel · DCAMARGO Advocacia"
+ },
+ "/ferramentas/area/": {
+  "descricao": "Conversão de áreas: Converta metros quadrados em hectares. Calculadora de terrenos da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Conversão de áreas e medidas · DCAMARGO Advocacia"
+ },
+ "/ferramentas/atraso-entrega/": {
+  "descricao": "Atraso na entrega do imóvel: Estime a indenização se mantiver o contrato. Calculadora de na planta da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "Atraso na entrega do imóvel · DCAMARGO Advocacia"
+ },
+ "/ferramentas/caucao/": {
+  "descricao": "Caução em dinheiro: Calcule o equivalente em meses de aluguel. Calculadora de locação da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Calculadora de caução · DCAMARGO Advocacia"
+ },
+ "/ferramentas/cessao/": {
+  "descricao": "Distrato ou transferência do contrato?: Compare duas alternativas financeiras. Calculadora de na planta da DCAMARGO Advocacia, com as ressalvas e a base…",
+  "titulo": "Distrato ou transferência do contrato · DCAMARGO Advocacia"
+ },
+ "/ferramentas/cet/": {
+  "descricao": "Custo efetivo do financiamento: Estime o custo anual de parcelas iguais. Calculadora de financiamento da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "Custo efetivo do financiamento (CET) · DCAMARGO Advocacia"
+ },
+ "/ferramentas/compraaluguel/": {
+  "descricao": "Compra ou aluguel: Compare compra à vista e locação com fluxos mensais. Calculadora de investimentos da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "Comprar ou alugar: comparação · DCAMARGO Advocacia"
+ },
+ "/ferramentas/coproprietario/": {
+  "descricao": "Aluguel pelo uso de imóvel comum: Estime a parcela econômica de um coproprietário. Calculadora de locação da DCAMARGO Advocacia, com as ressalvas e a base…",
+  "titulo": "Aluguel pelo uso de imóvel comum · DCAMARGO Advocacia"
+ },
+ "/ferramentas/correcao/": {
+  "descricao": "Correção monetária: Atualize por um percentual acumulado. Calculadora de atualização da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Calculadora de correção monetária · DCAMARGO Advocacia"
+ },
+ "/ferramentas/debito/": {
+  "descricao": "Débito e encargos: Calcule uma parcela vencida com correção, multa e juros. Calculadora de condomínios da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "Débito e encargos de condomínio · DCAMARGO Advocacia"
+ },
+ "/ferramentas/distrato-lote/": {
+  "descricao": "Cancelar compra de terreno em loteamento: Estime a restituição por desistência do comprador. Calculadora de na planta da DCAMARGO Advocacia, com as ressalvas…",
+  "titulo": "Cancelar compra de terreno loteado · DCAMARGO Advocacia"
+ },
+ "/ferramentas/distrato/": {
+  "descricao": "Cancelar compra na planta: Estime quanto pode receber de volta. Calculadora de na planta da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Cancelar compra na planta · DCAMARGO Advocacia"
+ },
+ "/ferramentas/divorcio/": {
+  "descricao": "Divisão de bens no divórcio: Divida somente o patrimônio comum já identificado. Calculadora de patrimônio da DCAMARGO Advocacia, com as ressalvas e a base…",
+  "titulo": "Divisão de bens no divórcio · DCAMARGO Advocacia"
+ },
+ "/ferramentas/documentos/": {
+  "descricao": "Matrícula, certidões, convenção, atas e outros documentos de imóvel: para que servem, onde conseguir e qual a validade de cada um.",
+  "titulo": "Documentos do imóvel e sua validade · DCAMARGO Advocacia"
+ },
+ "/ferramentas/excesso/": {
+  "descricao": "Excesso de meação ou quinhão: Compare o valor recebido com o devido. Calculadora de patrimônio da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "Excesso de meação ou quinhão · DCAMARGO Advocacia"
+ },
+ "/ferramentas/financiamento/": {
+  "descricao": "SAC e Price: Compare parcelas e juros com taxa fixa mensal. Calculadora de financiamento da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Financiamento: SAC e Price · DCAMARGO Advocacia"
+ },
+ "/ferramentas/fruicao/": {
+  "descricao": "Desconto pelo uso do imóvel: Calcule a fruição no distrato. Calculadora de na planta da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Desconto pelo uso do imóvel · DCAMARGO Advocacia"
+ },
+ "/ferramentas/heranca/": {
+  "descricao": "Meação e herança: cenário básico: Exemplo restrito: comunhão parcial, somente bens comuns e filhos. Calculadora de patrimônio da DCAMARGO Advocacia, com as…",
+  "titulo": "Meação e herança: cenário básico · DCAMARGO Advocacia"
+ },
+ "/ferramentas/ibs-obra/": {
+  "descricao": "IBS e CBS sobre serviços de obra: Simule a carga no regime regular. Calculadora de construção da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "IBS e CBS sobre serviços de obra · DCAMARGO Advocacia"
+ },
+ "/ferramentas/incc/": {
+  "descricao": "Correção pelo INCC: Atualize uma parcela da obra. Calculadora de construção da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Correção pelo INCC · DCAMARGO Advocacia"
+ },
+ "/ferramentas/iptu/": {
+  "descricao": "IPTU: Estime o imposto anual. Calculadora de tributos da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "IPTU · calculadora de tributos · DCAMARGO Advocacia"
+ },
+ "/ferramentas/ir-aluguel/": {
+  "descricao": "IR sobre aluguel recebido (2026): Estime o imposto mensal de pessoa física. Calculadora de tributos da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "IR sobre aluguel recebido (2026) · DCAMARGO Advocacia"
+ },
+ "/ferramentas/ir-ganho/": {
+  "descricao": "IR sobre lucro na venda de imóvel: Calcule o ganho e aplique fatores de redução e benefícios confirmados. Calculadora de tributos da DCAMARGO Advocacia, com…",
+  "titulo": "IR sobre ganho na venda de imóvel · DCAMARGO Advocacia"
+ },
+ "/ferramentas/iss-obra/": {
+  "descricao": "ISS da construção: Quanto de ISS incide sobre os serviços? Calculadora de construção da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "ISS da construção · DCAMARGO Advocacia"
+ },
+ "/ferramentas/itbi/": {
+  "descricao": "ITBI estimado: Use a base e alíquota aplicáveis. Calculadora de tributos da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "ITBI estimado · calculadora de tributos · DCAMARGO Advocacia"
+ },
+ "/ferramentas/itcmd-sc/": {
+  "descricao": "ITCMD de Santa Catarina por faixas: Calcule o imposto sobre a base tributável de cada beneficiário. Calculadora de tributos da DCAMARGO Advocacia, com as…",
+  "titulo": "ITCMD de Santa Catarina por faixas · DCAMARGO Advocacia"
+ },
+ "/ferramentas/itcmd/": {
+  "descricao": "ITCMD estimado: Estimativa com alíquota efetiva informada. Calculadora de tributos da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Calculadora de ITCMD · DCAMARGO Advocacia"
+ },
+ "/ferramentas/itr/": {
+  "descricao": "ITR do imóvel rural: Calcule o imposto com área e utilização. Calculadora de tributos da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "ITR do imóvel rural · DCAMARGO Advocacia"
+ },
+ "/ferramentas/juros/": {
+  "descricao": "Juros simples e compostos: Compare métodos matemáticos. Calculadora de atualização da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Juros simples e compostos · DCAMARGO Advocacia"
+ },
+ "/ferramentas/legitima/": {
+  "descricao": "Quanto posso deixar em testamento?: Calcule a metade reservada quando há herdeiros necessários. Calculadora de patrimônio da DCAMARGO Advocacia, com as…",
+  "titulo": "Quanto posso deixar em testamento · DCAMARGO Advocacia"
+ },
+ "/ferramentas/leilao/": {
+  "descricao": "Leilão imobiliário: Estime custos e diferença patrimonial. Calculadora de investimentos da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Leilão imobiliário: viabilidade · DCAMARGO Advocacia"
+ },
+ "/ferramentas/lotes/": {
+  "descricao": "Divisão matemática de terreno: Estime área média e valor por lote. Calculadora de terrenos da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Divisão de terreno em lotes · DCAMARGO Advocacia"
+ },
+ "/ferramentas/metro/": {
+  "descricao": "Valor por metro quadrado: Compare o preço unitário do imóvel. Calculadora de compra e venda da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Valor por metro quadrado · DCAMARGO Advocacia"
+ },
+ "/ferramentas/multa/": {
+  "descricao": "Multa rescisória: Proporção pelo período restante. Calculadora de locação da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Calculadora de multa rescisória · DCAMARGO Advocacia"
+ },
+ "/ferramentas/outorga/": {
+  "descricao": "Outorga onerosa para construir: Simule o custo unitário informado. Calculadora de terrenos da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Outorga onerosa para construir · DCAMARGO Advocacia"
+ },
+ "/ferramentas/partilha/": {
+  "descricao": "Divisão percentual de bens: Distribua um patrimônio por percentual informado. Calculadora de patrimônio da DCAMARGO Advocacia, com as ressalvas e a base…",
+  "titulo": "Divisão percentual de bens · DCAMARGO Advocacia"
+ },
+ "/ferramentas/permuta/": {
+  "descricao": "Permuta de terreno por unidades: Compare o valor econômico dos bens. Calculadora de compra e venda da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "Permuta de terreno por unidades · DCAMARGO Advocacia"
+ },
+ "/ferramentas/pf-holding/": {
+  "descricao": "Pessoa física ou holding: comparação de cenários: Compare cargas informadas sem presumir que abrir empresa reduz impostos. Calculadora de tributos da…",
+  "titulo": "Pessoa física ou holding: comparação · DCAMARGO Advocacia"
+ },
+ "/ferramentas/potencial/": {
+  "descricao": "Quanto posso construir no terreno?: Veja limites matemáticos de área. Calculadora de terrenos da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "Quanto posso construir no terreno · DCAMARGO Advocacia"
+ },
+ "/ferramentas/primeiro-registro/": {
+  "descricao": "Registro do primeiro imóvel financiado: Simule a redução legal dos emolumentos. Calculadora de cartório da DCAMARGO Advocacia, com as ressalvas e a base…",
+  "titulo": "Registro do primeiro imóvel financiado · DCAMARGO Advocacia"
+ },
+ "/ferramentas/rateio/": {
+  "descricao": "Rateio de despesas: Distribuição igualitária ou percentual. Calculadora de condomínios da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Rateio de despesas de condomínio · DCAMARGO Advocacia"
+ },
+ "/ferramentas/reajuste/": {
+  "descricao": "Reajuste de aluguel: Aplique um índice acumulado informado. Calculadora de locação da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Calculadora de reajuste de aluguel · DCAMARGO Advocacia"
+ },
+ "/ferramentas/reforma-enquadramento/": {
+  "descricao": "Reforma tributária: locador pessoa física: Verificação indicativa dos critérios quantitativos do art. 251. Calculadora de tributos da DCAMARGO Advocacia, com…",
+  "titulo": "Reforma tributária do locador PF · DCAMARGO Advocacia"
+ },
+ "/ferramentas/reforma-locacao/": {
+  "descricao": "Reforma tributária: locação (IBS e CBS): Simule o regime regular a partir de 2027, com redução de 70% e redutor residencial. Calculadora de tributos da…",
+  "titulo": "Reforma tributária na locação (IBS/CBS) · DCAMARGO Advocacia"
+ },
+ "/ferramentas/reforma-temporada/": {
+  "descricao": "IBS e CBS: aluguel por temporada: Locação residencial de até 90 dias ininterruptos, por contribuinte do regime regular. Calculadora de tributos da DCAMARGO…",
+  "titulo": "IBS e CBS no aluguel por temporada · DCAMARGO Advocacia"
+ },
+ "/ferramentas/reforma-transicao/": {
+  "descricao": "Reforma tributária: contratos antigos de locação: Simulação da opção especial de 3,65% sobre receita bruta. Calculadora de tributos da DCAMARGO Advocacia…",
+  "titulo": "Reforma tributária: contratos antigos · DCAMARGO Advocacia"
+ },
+ "/ferramentas/reforma-venda/": {
+  "descricao": "Reforma tributária: venda de imóvel (IBS e CBS): Regime regular a partir de 2027: redução de 50% e redutores de base. Calculadora de tributos da DCAMARGO…",
+  "titulo": "Reforma tributária na venda de imóvel · DCAMARGO Advocacia"
+ },
+ "/ferramentas/renda/": {
+  "descricao": "Rentabilidade de aluguel: Receita líquida com vacância e despesas. Calculadora de investimentos da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "Rentabilidade de aluguel · DCAMARGO Advocacia"
+ },
+ "/ferramentas/restituicao/": {
+  "descricao": "Atualizar parcelas pagas: Atualize até três pagamentos separadamente. Calculadora de na planta da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "Atualizar parcelas pagas · DCAMARGO Advocacia"
+ },
+ "/ferramentas/ret/": {
+  "descricao": "RET de incorporação: cenário histórico: Compare o recolhimento unificado no regime especial antes da substituição de PIS/Cofins. Calculadora de tributos da…",
+  "titulo": "RET de incorporação · DCAMARGO Advocacia"
+ },
+ "/ferramentas/saldo-obra/": {
+  "descricao": "Saldo com a construtora: Atualize o saldo de um período. Calculadora de na planta da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Saldo com a construtora · DCAMARGO Advocacia"
+ },
+ "/ferramentas/sero/": {
+  "descricao": "INSS da obra (SERO): Quanto falta pagar pela regularização da obra? Calculadora de construção da DCAMARGO Advocacia, com as ressalvas e a base legal…",
+  "titulo": "INSS da obra (SERO) · DCAMARGO Advocacia"
+ },
+ "/ferramentas/spu/": {
+  "descricao": "Laudêmio, foro e ocupação: Calcule encargos de terreno da União. Calculadora de tributos da DCAMARGO Advocacia, com as ressalvas e a base legal indicadas.",
+  "titulo": "Laudêmio, foro e ocupação · DCAMARGO Advocacia"
+ },
+ "/ferramentas/usufruto/": {
+  "descricao": "Doação com reserva de usufruto: Simule valores de nua-propriedade e usufruto. Calculadora de patrimônio da DCAMARGO Advocacia, com as ressalvas e a base…",
+  "titulo": "Doação com reserva de usufruto · DCAMARGO Advocacia"
+ },
+ "/guias/": {
+  "descricao": "Guias objetivos sobre imóvel sem escritura, usucapião, inventário, compra, aluguel, condomínio, leilão e adjudicação, com os documentos e prazos principais.",
+  "titulo": "Guias práticos de direito imobiliário · DCAMARGO Advocacia"
+ },
+ "/guias/adjudicacao-compulsoria/": {
+  "descricao": "Comprou um imóvel, mas a escritura não foi assinada? É um procedimento para obter o título necessário ao registro quando existe obrigação de transferir o…",
+  "titulo": "Adjudicação compulsória: guia prático · DCAMARGO Advocacia"
+ },
+ "/guias/adjudicacao-execucao/": {
+  "descricao": "É possível receber um imóvel como pagamento de uma dívida judicial? Na execução, o credor pode pedir que um bem penhorado lhe seja atribuído para satisfazer…",
+  "titulo": "Adjudicação de imóvel penhorado · DCAMARGO Advocacia"
+ },
+ "/guias/aluguel/": {
+  "descricao": "A Lei do Inquilinato equilibra direitos de quem aluga e de quem é inquilino. Conhecer as regras principais ajuda a evitar conflitos e a resolver os que…",
+  "titulo": "Aluguel: reajuste e garantias · DCAMARGO Advocacia"
+ },
+ "/guias/antes-de-comprar/": {
+  "descricao": "A matrícula é a certidão de nascimento do imóvel. Conferir esse documento, e alguns outros, antes de assinar ou de pagar o sinal evita a maior parte dos…",
+  "titulo": "Antes de comprar: conferir a matrícula · DCAMARGO Advocacia"
+ },
+ "/guias/condominio/": {
+  "descricao": "A cota condominial paga as despesas de todos. Por isso, a lei dá ao condomínio meios rápidos de cobrança, e o atraso costuma sair caro.",
+  "titulo": "Cotas de condomínio em atraso · DCAMARGO Advocacia"
+ },
+ "/guias/inventario/": {
+  "descricao": "Quando alguém falece deixando um imóvel, ele só passa para os herdeiros depois do inventário e do registro da partilha. Hoje, boa parte dos inventários pode…",
+  "titulo": "Inventário: cartório ou Justiça · DCAMARGO Advocacia"
+ },
+ "/guias/leilao/": {
+  "descricao": "Na maior parte dos financiamentos, o imóvel fica em alienação fiduciária: em caso de atraso, o banco pode retomá-lo sem processo judicial. Os prazos são…",
+  "titulo": "Leilão do imóvel financiado · DCAMARGO Advocacia"
+ },
+ "/guias/sem-escritura/": {
+  "descricao": "Ter um contrato e morar no imóvel há anos não é o mesmo que ser dono no papel. Existem caminhos para regularizar, e a escolha depende dos documentos que você…",
+  "titulo": "Imóvel sem escritura: por onde começar · DCAMARGO Advocacia"
+ },
+ "/guias/usucapiao/": {
+  "descricao": "A usucapião reconhece como dono quem exerce a posse de um imóvel pelo tempo e com os requisitos da lei. Desde o Código de Processo Civil de 2015, ela também…",
+  "titulo": "Usucapião em cartório, passo a passo · DCAMARGO Advocacia"
+ },
+ "/privacidade/": {
+  "descricao": "Como a DCAMARGO Advocacia trata os dados pessoais recebidos pelo site, pelo WhatsApp e por e-mail, conforme a LGPD.",
+  "titulo": "Política de privacidade · DCAMARGO Advocacia"
+ },
+ "/radar/": {
+  "descricao": "Notas curtas sobre mudanças na lei e na jurisprudência que afetam imóveis, tributos, inventário, condomínio e financiamento.",
+  "titulo": "Radar imobiliário: novidades jurídicas · DCAMARGO Advocacia"
+ },
+ "/radar/nota-condominio/": {
+  "descricao": "Desde 30 de agosto de 2024, se a convenção não previr outros juros, a cota condominial em atraso tem juros pela taxa legal do Código Civil, além de correção…",
+  "titulo": "Cota de condomínio em atraso e juros · DCAMARGO Advocacia"
+ },
+ "/radar/nota-inventario/": {
+  "descricao": "A parte do herdeiro menor ou incapaz deve ser recebida em fração ideal de cada bem, sem atos de disposição sobre esses bens, e a escritura depende de…",
+  "titulo": "Inventário em cartório e herdeiro menor · DCAMARGO Advocacia"
+ },
+ "/radar/nota-leilao/": {
+  "descricao": "O Marco Legal das Garantias fixou o primeiro leilão em até 60 dias do registro da consolidação e o segundo nos 15 dias seguintes. Até o segundo leilão, o…",
+  "titulo": "Preferência do devedor no leilão · DCAMARGO Advocacia"
+ },
+ "/radar/nota-reforma/": {
+  "descricao": "As operações com imóveis entram em um regime específico, com redutores e alíquotas reduzidas, ao lado dos tributos patrimoniais como ITBI e IPTU. A transição…",
+  "titulo": "Imóveis no IBS e CBS a partir de 2027 · DCAMARGO Advocacia"
+ },
+ "/radar/nota-reurb/": {
+  "descricao": "Na REURB, a legitimação fundiária só se aplica a núcleos urbanos informais comprovadamente existentes até essa data. Nos demais, usam-se a legitimação de…",
+  "titulo": "Legitimação fundiária: núcleos até 2016 · DCAMARGO Advocacia"
+ },
+ "/radar/nota-stf/": {
+  "descricao": "O Supremo julgou constitucional a retomada do imóvel pelo procedimento em cartório previsto na Lei 9.514/1997. O devedor continua podendo levar à Justiça…",
+  "titulo": "STF: execução extrajudicial fiduciária · DCAMARGO Advocacia"
+ }
+}
