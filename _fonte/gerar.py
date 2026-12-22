@@ -103,10 +103,10 @@ for g,h in guias.items():
 # ---------- áreas ----------
 TITULOS={}
 GR={'regularizacao':'Regularização de imóveis','contratos':'Contratos imobiliários','patrimonio':'Patrimônio e sucessões','condominios':'Condomínios','territorio':'Urbanismo e imóveis rurais','institucional':'Municípios e OSCs'}
-FG={'regularizacao':('documentos','usucapiao-custo','registro'),'contratos':('aquisicao','itbi','documentos'),'patrimonio':('inventario','itcmd-sc','partilha'),'condominios':('debito','rateio'),'territorio':('potencial','regularizar-obra','itr'),'institucional':('outorga','potencial')}
+FG={'regularizacao':('documentos',),'contratos':('financiamento','multa','reajuste','documentos'),'patrimonio':('correcao','documentos'),'condominios':('correcao','juros'),'territorio':('metro','documentos'),'institucional':('documentos',)}
 temas=pag['areas'].find_all('details',class_='tema'); nome={t['id']:t.strong.text.strip() for t in temas}
 COMPLETAS={
- 'usucapiao':('usucapiao.html','Usucapião extrajudicial e judicial','Reconhecimento da propriedade pela posse prolongada. Atuação no Paraná, em Santa Catarina e no Rio Grande do Sul.','Usucapião extrajudicial e judicial · DCAMARGO Advocacia','Requisitos da usucapião, procedimento no Registro de Imóveis, provas da posse e via judicial. Atuação nos três estados do Sul.','usucapião',[('Guia: prazos e modalidades','/guias/usucapiao/'),('Regularização de imóveis','/regularizacao-de-imoveis/'),('Custos da usucapião extrajudicial','/ferramentas/usucapiao-custo/')]),
+ 'usucapiao':('usucapiao.html','Usucapião extrajudicial e judicial','Reconhecimento da propriedade pela posse prolongada. Atuação no Paraná, em Santa Catarina e no Rio Grande do Sul.','Usucapião extrajudicial e judicial · DCAMARGO Advocacia','Requisitos da usucapião, procedimento no Registro de Imóveis, provas da posse e via judicial. Atuação nos três estados do Sul.','usucapião',[('Guia: prazos e modalidades','/guias/usucapiao/'),('Regularização de imóveis','/regularizacao-de-imoveis/'),('Documentos imobiliários','/ferramentas/documentos/')]),
  'reurb':('reurb.html','Regularização Fundiária Urbana (REURB)','Assessoria a moradores, associações e proprietários de núcleos urbanos informais.','REURB: Regularização Fundiária Urbana · DCAMARGO Advocacia','Regularização de núcleos urbanos informais: REURB-S e REURB-E, legitimados, etapas, e documentos. Atuação nos três estados do Sul.','REURB',[('Para municípios e OSCs','/areas/institucional/'),('Regularização de imóveis','/regularizacao-de-imoveis/'),('Radar: a data limite da legitimação fundiária','/radar/nota-reurb/')]),
  'institucional':('institucional.html','Municípios e entidades','Assessoria jurídica ao setor público e às organizações da sociedade civil.','Assessoria a municípios e entidades · DCAMARGO Advocacia','Apoio jurídico a prefeituras e OSCs: REURB, gestão de imóveis públicos, habitação, desapropriação e parcerias da Lei 13.019/2014.','assessoria a município ou OSC',[('Municípios','/municipios/'),('Entidades','/entidades/'),('Criação de ZEIS','/municipios/zeis/')])}
 ix=copy.copy(pag['areas'])
@@ -143,7 +143,7 @@ for k,n,tm,sub,de,ab in PUB:
         c=f'<p class="lead">{e(ld)}</p><h2>Situações mais comuns</h2>{ul(hi)}<h2>Escopo da atuação</h2>{ul(at)}<h2>O que a legislação prevê</h2>{ul(po)}<div class="caixa-docs"><h2>Documentos para a análise inicial</h2>{ul(dc)}</div><p class="aviso">Base legal: {e(bl)}. Conteúdo informativo. A orientação jurídica depende da análise de cada situação.</p>'
         escreve(pp,'areas',f'{t1} · {n} · DCAMARGO Advocacia',f'{s1} Atuação no Paraná, em Santa Catarina e no Rio Grande do Sul.',topo(t1,s1,t2)+artigo(c,lateral(t1,viz+[('Todos os temas: '+n,f'/{k}/')],'Temas relacionados')),t2)
 p='/regularizacao-de-imoveis/'; tr=[('Regularização de imóveis',p)]
-escreve(p,'areas','Regularização de imóveis no Sul do Brasil · DCAMARGO Advocacia','Regularização de imóvel sem escritura, construção não averbada e loteamento irregular. Atuação no Paraná, em Santa Catarina e no Rio Grande do Sul.',topo('Regularização de imóveis','Análise da matrícula, dos títulos e da posse para definir a via extrajudicial, administrativa ou judicial.',tr)+artigo(lê('paginas/regularizacao.html'),lateral('regularização de imóvel',[('Usucapião','/areas/usucapiao/'),('REURB','/areas/reurb/'),('Guia: imóvel sem escritura','/guias/sem-escritura/'),('Custos de regularização de obra','/ferramentas/regularizar-obra/')])),tr)
+escreve(p,'areas','Regularização de imóveis no Sul do Brasil · DCAMARGO Advocacia','Regularização de imóvel sem escritura, construção não averbada e loteamento irregular. Atuação no Paraná, em Santa Catarina e no Rio Grande do Sul.',topo('Regularização de imóveis','Análise da matrícula, dos títulos e da posse para definir a via extrajudicial, administrativa ou judicial.',tr)+artigo(lê('paginas/regularizacao.html'),lateral('regularização de imóvel',[('Usucapião','/areas/usucapiao/'),('REURB','/areas/reurb/'),('Guia: imóvel sem escritura','/guias/sem-escritura/'),('Documentos imobiliários','/ferramentas/documentos/')])),tr)
 
 # ---------- radar ----------
 notas=pag['radar'].find_all('article',class_='nota-radar')
@@ -157,16 +157,16 @@ fe=pag['ferramentas']; docs=str(fe.find(id='documentos'))
 cat=copy.copy(fe); cat.find(id='documentos').decompose(); cat.find(id='dc-work').decompose(); cat.find(id='dc-back').decompose()
 for t in T.values(): cat.find(id='dc-list').append(B(f'<a class="dc-tile" data-id="{t["id"]}" href="/ferramentas/{t["id"]}/"><strong>{e(t["title"])}</strong><span>{e(t["desc"])}</span><span class="dc-arrow" aria-hidden="true">›</span></a>','html.parser'))
 cat.find(class_='dc-tools').insert_after(B('<section class="band areia"><div class="wrap"><h2>Documentos imobiliários</h2><p style="margin:12px 0 18px">Finalidade, órgão emissor e validade dos principais documentos.</p><a class="link ouroe" href="/ferramentas/documentos/">Consultar os documentos</a></div></section>','html.parser'))
-JS=('calculos.js','ferramentas.js'); fdiv=lambda x:f'<div data-pagina="ferramentas">{x}</div>'
-escreve('/ferramentas/','ferramentas',*sm('/ferramentas/'),fdiv(''.join(map(str,cat.contents))),[('Ferramentas','/ferramentas/')],JS)
+JS=('calculos.js','ferramentas.js');  # só nas páginas de cálculo
+fdiv=lambda x:f'<div data-pagina="ferramentas">{x}</div>'
+escreve('/ferramentas/','ferramentas',*sm('/ferramentas/'),fdiv(''.join(map(str,cat.contents))),[('Ferramentas','/ferramentas/')])
 tr=[('Ferramentas','/ferramentas/'),('Documentos imobiliários','/ferramentas/documentos/')]
 escreve('/ferramentas/documentos/','ferramentas',*sm('/ferramentas/documentos/'),topo('Documentos imobiliários','Finalidade, órgão emissor e validade dos principais documentos.',tr)+docs,tr)
 w=copy.copy(fe.find(id='dc-work')); del w['hidden']
 for i in('dc-cat','dc-title','dc-desc'): w.find(id=i).decompose()
 for t in T.values():
     p=f'/ferramentas/{t["id"]}/'; tr=[('Ferramentas','/ferramentas/'),(t['title'],p)]; x=copy.copy(w); x.find(id='dc-note').string=t['note']+' '+DC['AVISO']
-    if t['id'].startswith('reforma-'): x.find(id='dc-note').append(B(' <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm" rel="noopener noreferrer" target="_blank">Consulte a LC 214/2025 atualizada.</a> <a href="https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/entenda" rel="noopener noreferrer" target="_blank">Cronograma: 2026 teste, 2027–2032 transição, 2033 regime integral.</a>','html.parser'))
-    par=[o for o in T.values() if o['grupo']==t['grupo'] and o is not t][:6]
+    par=sorted((o for o in T.values() if o is not t),key=lambda o:o['grupo']!=t['grupo'])[:6]
     m=(f'{t["title"]} · calculadora · DCAMARGO Advocacia',f'{t["desc"]} Calculadora gratuita, sem cadastro. {t["note"]}'[:158].rsplit(' ',1)[0]+'…')
     escreve(p,'ferramentas',*m,fdiv(topo(t['title'],t['desc'],tr)+f'<section class="band dc-tools"><div class="wrap"><a class="dc-back" href="/ferramentas/">‹ Todas as calculadoras</a>{x}<p class="dc-note">As simulações não constituem parecer jurídico, avaliação imobiliária ou cálculo tributário oficial. Confira os parâmetros com os órgãos competentes e os documentos do caso.</p></div></section><section class="band areia"><div class="wrap"><h2>Simulações relacionadas</h2><ul class="dc-links">'+''.join(f'<li><a class="link ouroe" href="/ferramentas/{o["id"]}/">{e(o["title"])}</a></li>' for o in par)+f'</ul><p style="margin-top:28px"><a class="botao" href="{zap(t["title"])}" rel="noopener" target="_blank">{icone("i-whats")}Contato pelo WhatsApp</a></p></div></section>'),tr,JS,f' data-ferramenta="{t["id"]}"')
 
@@ -181,7 +181,7 @@ for k,n,tm,sub,de,ab in PUB:
     for i,v in tm.items(): ind(v[1],v[2],f'/{k}/{i}/',n,{'zeis':'zona especial de interesse social zeis','parcerias':'mrosc termo de fomento colaboracao','areas-de-risco':'enchente encosta app'}.get(i,''),v[3]+' '+' '.join(v[4]+v[5]+v[6]))
 for g,h in guias.items():
     s=pag['guia/'+g].find(class_='sub') or pag['guia/'+g].find(class_='lead'); ind(h,s.text.strip() if s else '',f'/guias/{g}/','Guias',SIN.get(g,''),tx(miolo('guia/'+g)))
-for t in T.values(): ind(t['title'],t['desc'],f'/ferramentas/{t["id"]}/','Calculadoras','imposto da obra construir casa' if re.search('sero|inss|iss|cub|sinapi',t['title'],re.I) else 'cancelar compra desistir apartamento dinheiro de volta' if 'distrato' in t['title'].lower() else '')
+for t in T.values(): ind(t['title'],t['desc'],f'/ferramentas/{t["id"]}/','Calculadoras')
 for d in fe.find(id='documentos').find_all('details'): ind(d.summary.text,d.p.text,'/ferramentas/documentos/','Documentos','validade prazo onde conseguir')
 for n in notas: ind(n.h2.text.strip(),n.p.text,f'/radar/{n["id"]}/','Radar')
 for d in pag['inicio'].select('.faq details'): ind(d.summary.text,d.p.text,'/','Dúvidas frequentes')

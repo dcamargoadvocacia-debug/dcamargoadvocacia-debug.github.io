@@ -12,7 +12,7 @@ const ZAP='https://wa.me/5547999554408?text=',EMAIL='dcamargoadvocacia@gmail.com
 const antigo=()=>{let h='';try{h=decodeURIComponent(location.hash.slice(1))}catch(e){}
  const [a,b,...r]=h.split('/');if(!b&&!['areas','ferramentas','guias','radar','escritorio','contato','privacidade','busca'].includes(a))return;
  let d=null;if(a==='guia')d='/guias/'+b+'/';else if(a==='areas')d=!b?'/areas/':b==='grupo'?'/areas/#grupo-'+r[0]:'/areas/'+b+'/';
- else if(a==='ferramentas')d=!b?'/ferramentas/':b==='categoria'||b==='busca'?'/ferramentas/#'+b+'-'+slug(r.join(' ')):'/ferramentas/'+b+'/';
+ else if(a==='ferramentas')d=!b?'/ferramentas/':b==='categoria'||b==='busca'?'/ferramentas/':'/ferramentas/'+b+'/';
  else if(a==='radar')d=b?'/radar/'+b+'/':'/radar/';else if(a==='contato')d='/contato/'+(b?'#'+b:'');else if(a==='busca')d='/busca/'+(b?'#'+slug(b):'');
  else if(['guias','escritorio','privacidade'].includes(a))d='/'+a+'/';
  if(d)location.replace(L(d))};
@@ -26,7 +26,6 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.cont
 
 /* Busca geral: leva à página de pesquisa */
 if(document.body.dataset.pagina!=='busca')document.querySelectorAll('.global-form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const v=slug(f.querySelector('input').value);location.href=L('/busca/'+(v?'#'+v:''))}));
-el('v5-search')?.addEventListener('submit',e=>{e.preventDefault();const v=slug(el('v5-query').value);location.href=L('/ferramentas/'+(v?'#busca-'+v:''))});
 
 /* Situações da triagem (página inicial) */
 if(el('p-titulo')){
